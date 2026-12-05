@@ -1,3 +1,4 @@
+import ResumeServices from "./ResumeServices";
 import { useMemo, useState } from "react";
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BookOpen, CheckCircle2,
@@ -32,6 +33,9 @@ function App() {
         </a>
         <nav className={`nav-links ${mobileOpen ? "nav-open" : ""}`}>
           <a href="#home" onClick={() => setMobileOpen(false)}>Home</a>
+          <a href="#resume-services" onClick={() => setMobileOpen(false)}>
+  Resume Templates
+</a>
           <a href="#resources" onClick={() => setMobileOpen(false)}>Resources</a>
           <a href="#benefits" onClick={() => setMobileOpen(false)}>Why LearnHub</a>
           <a href="#faq" onClick={() => setMobileOpen(false)}>FAQ</a>
@@ -249,7 +253,7 @@ function App() {
     )}
 
 </section>
-
+<ResumeServices />
         <section className="benefits-section section-wrap" id="benefits">
           <div className="benefits-intro"><div className="eyebrow">A CLEARER WAY TO LEARN</div><h2>Everything you need<br />to move forward.</h2><p>Spend less time searching and more time learning with organized resources made for focused preparation.</p></div>
           <div className="benefit-list">
